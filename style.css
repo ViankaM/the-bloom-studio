@@ -544,3 +544,10 @@ header {
 .contact-details a:hover {
     color: var(--color-rose);
 }
+.demo-notice {
+    color: var(--color-rose);
+    font-size: 12px;
+    text-align: center;
+    margin-top: 20px;
+    opacity: 0.9;
+}
