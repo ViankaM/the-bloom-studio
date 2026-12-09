@@ -365,6 +365,8 @@ header {
 /* Button hover effect */
 .contact-button:hover {
     background-color: var(--color-brown);
+    color: var(--color-white);
+    transform: translateY(-3px);
 }
 
 /* =================================
