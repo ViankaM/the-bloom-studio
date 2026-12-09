@@ -248,6 +248,7 @@ header {
 .service-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 30px rgba(73, 54, 50, 0.08);
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 /* =================================
