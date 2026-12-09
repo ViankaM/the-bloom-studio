@@ -11,6 +11,10 @@ The website features a soft, elegant design inspired by beauty, relaxation and s
 
 [View The Bloom Studio](https://viankam.github.io/the-bloom-studio/)
 
+## 📸 Website Preview
+
+![The Bloom Studio website preview](bloom-studio-preview.png)
+
 ## ✨ Features
 
 - Responsive website layout
